@@ -1,0 +1,27 @@
+<html>
+    <title>replit</title>
+    <body>
+        <h1>Registraation Form</h1>
+        <form>
+            <label>Name</label><br>
+            <input type="text" id="name"><br><br>
+            <label>Class</label><br>
+            <input type="text" id="class"><br><br>
+            <label>School</label><br>
+            <input type="text" id="school"><br><br>
+            <label>City</label><br>
+            <input type="text" id="city"><br><br>
+            <label>Email id</label><br>
+            <input type="text" id="email"><br><br>
+            <label>Contact Number(This will be hidden)</label><br>
+            <input type="password" id="contact"><br><br>
+            <label>Gender</label>
+            <input type="radio" id="Female" name="gender" value="Female">Female<br>
+            <input type="radio" id="Male" name="gender" value="Male">Male<br><br>
+            <label>Favorite City</label>
+            <input type="checkbox" id="city" value="Bangalore">Bangalore<br>
+            <input type="chackbox" id="city" value="Hyderabad">Hyderabad<br><br>
+            <input type="submit">
+        </form>
+    </body>
+</html>
